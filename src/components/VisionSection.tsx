@@ -72,45 +72,32 @@ export function VisionSection() {
                     </p>
                 </motion.div>
 
-                {/* Chevron Cards */}
-                <div className="flex flex-col gap-3">
+                {/* Grid of Boxes */}
+                <div className="grid md:grid-cols-2 gap-6">
                     {cards.map((card, i) => (
                         <motion.div
                             key={i}
-                            initial={{
-                                opacity: 0,
-                                x: card.direction === 'left' ? -80 : 80
-                            }}
-                            whileInView={{ opacity: 1, x: 0 }}
+                            initial={{ opacity: 0, y: 20 }}
+                            whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{
                                 duration: 0.5,
-                                delay: 0.08 * i,
-                                ease: [0.25, 0.46, 0.45, 0.94]
+                                delay: 0.1 * i,
+                                ease: "easeOut"
                             }}
-                            className={`group relative flex items-center gap-4 py-6 px-6 rounded-xl transition-all duration-300 hover:scale-[1.02] ${card.direction === 'left'
-                                ? 'bg-zinc-100 border-l-[6px] border-l-zinc-300 border-y border-r border-zinc-200 pr-10 mr-auto'
-                                : 'bg-zinc-100 border-r-[6px] border-r-zinc-300 border-y border-l border-zinc-200 pl-10 ml-auto flex-row-reverse text-right'
-                                }`}
-                            style={{
-                                clipPath: card.direction === 'left'
-                                    ? 'polygon(0 0, 95% 0, 100% 50%, 95% 100%, 0 100%)'
-                                    : 'polygon(5% 0, 100% 0, 100% 100%, 5% 100%, 0 50%)',
-                                maxWidth: '75%',
-                                filter: 'drop-shadow(0 20px 13px rgb(0 0 0 / 0.15)) drop-shadow(0 8px 5px rgb(0 0 0 / 0.1))'
-                            }}
+                            className="bg-zinc-50 border border-zinc-200 p-6 rounded-2xl flex items-start gap-5 shadow-sm hover:shadow-md transition-all hover:-translate-y-1"
                         >
                             {/* Icon */}
-                            <div className={`flex-shrink-0 p-3 rounded-xl bg-gradient-to-br ${card.accent} text-white shadow-md`}>
+                            <div className={`flex-shrink-0 p-3.5 rounded-xl bg-gradient-to-br ${card.accent} text-white shadow-md`}>
                                 {card.icon}
                             </div>
 
-                            {/* Content - matching ShiftSection font sizes */}
-                            <div className={card.direction === 'right' ? 'text-right' : ''}>
-                                <h3 className="text-lg font-bold text-zinc-900 mb-1 tracking-tight">
+                            {/* Content */}
+                            <div className="text-left">
+                                <h3 className="text-lg font-bold text-zinc-900 mb-1.5 tracking-tight">
                                     {card.title}
                                 </h3>
-                                <p className="text-zinc-500 text-sm leading-relaxed">
+                                <p className="text-zinc-600 text-sm leading-relaxed">
                                     {card.text}
                                 </p>
                             </div>
