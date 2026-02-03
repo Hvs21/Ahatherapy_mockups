@@ -64,7 +64,7 @@ export function VisionSection() {
                     transition={{ duration: 0.7 }}
                     className="text-center mb-14"
                 >
-                    <h2 className="text-4xl md:text-5xl font-bold text-zinc-900 mb-4 leading-tight tracking-tight whitespace-nowrap">
+                    <h2 className="text-4xl md:text-5xl font-bold text-zinc-900 mb-4 leading-tight tracking-tight">
                         Why Campus Infrastructure <span className="text-red-600">Falls Short</span>
                     </h2>
                     <p className="text-lg text-zinc-600 max-w-xl mx-auto">

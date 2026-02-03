@@ -91,7 +91,7 @@ export function CounselorFeatureSection() {
                             </div>
 
                             {/* The 3 Cards Grid */}
-                            <div className="grid grid-cols-3 gap-3 mb-6">
+                            <div className="grid grid-cols-1 md:grid-cols-3 gap-3 mb-6">
 
                                 {/* 1. RISK ASSESSMENT */}
                                 <div className="bg-white rounded-xl border border-red-100 shadow-sm overflow-hidden flex flex-col">
