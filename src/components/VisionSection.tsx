@@ -50,7 +50,7 @@ export function VisionSection() {
     ];
 
     return (
-        <section className="py-16 md:py-20 bg-white text-zinc-900 relative overflow-hidden flex items-center min-h-screen px-4 md:px-0">
+        <section className="py-16 md:py-20 bg-white text-zinc-900 relative overflow-hidden min-h-screen px-4 md:px-0 md:flex md:items-center">
             {/* Background gradient */}
             <div className="absolute inset-0 bg-gradient-to-b from-white via-zinc-50 to-white" />
 
@@ -62,12 +62,12 @@ export function VisionSection() {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.7 }}
-                    className="text-center mb-14"
+                    className="text-center mb-8 md:mb-14"
                 >
-                    <h2 className="text-4xl md:text-5xl font-bold text-zinc-900 mb-4 leading-tight tracking-tight">
+                    <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-zinc-900 mb-3 md:mb-4 leading-tight tracking-tight">
                         Why Campus Infrastructure <span className="text-red-600">Falls Short</span>
                     </h2>
-                    <p className="text-lg text-zinc-600 max-w-xl mx-auto">
+                    <p className="text-base md:text-lg text-zinc-600 max-w-xl mx-auto">
                         The system wasn't built for today's challenges
                     </p>
                 </motion.div>
