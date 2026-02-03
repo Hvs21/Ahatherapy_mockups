@@ -6,11 +6,11 @@ import { BarChart3, Map, AlertTriangle } from 'lucide-react';
 
 export function AdminFeatureSection() {
     return (
-        <section className="py-24 bg-white text-zinc-900 relative overflow-hidden flex items-center min-h-screen">
+        <section className="py-16 md:py-24 bg-white text-zinc-900 relative overflow-hidden flex items-center min-h-screen px-4 md:px-0">
             <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-blue-50 rounded-full blur-[100px] pointer-events-none" />
 
-            <div className="container mx-auto px-6 relative z-10 w-full">
-                <div className="grid lg:grid-cols-[1.5fr_1fr] gap-16 items-center">
+            <div className="container mx-auto px-4 md:px-6 relative z-10 w-full">
+                <div className="grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-8 md:gap-12 lg:gap-16 items-center">
 
                     {/* Left: The Dashboard UI */}
                     <motion.div
@@ -92,11 +92,11 @@ export function AdminFeatureSection() {
 
                     {/* Right: Narrative */}
                     <div>
-                        <span className="text-emerald-600 font-bold tracking-widest uppercase text-sm mb-4 block">Admin Insights</span>
-                        <h2 className="text-4xl md:text-5xl font-bold text-zinc-900 mb-6 leading-tight">
+                        <span className="text-emerald-600 font-bold tracking-widest uppercase text-xs md:text-sm mb-3 md:mb-4 block">Admin Insights</span>
+                        <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-zinc-900 mb-4 md:mb-6 leading-tight">
                             The Pulse of <br /><span className="text-emerald-600">Your Campus.</span>
                         </h2>
-                        <p className="text-lg text-zinc-600 mb-8 leading-relaxed">
+                        <p className="text-base md:text-lg text-zinc-600 mb-6 md:mb-8 leading-relaxed">
                             Eliminate the guesswork in student wellness. Access real-time, anonymized insights to spot trends and deploy support <b className="text-zinc-900">before</b> a crisis emerges.
                         </p>
 

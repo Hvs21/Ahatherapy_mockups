@@ -6,11 +6,11 @@ import Image from 'next/image';
 
 export function StudentFeatureSection() {
     return (
-        <section className="py-24 bg-white text-zinc-900 relative overflow-hidden flex items-center min-h-screen">
+        <section className="py-16 md:py-24 bg-white text-zinc-900 relative overflow-hidden flex items-center min-h-screen px-4 md:px-0">
             <div className="absolute center w-[700px] h-[700px] bg-emerald-50 rounded-full blur-[120px] pointer-events-none" />
 
-            <div className="container mx-auto px-6 relative z-10 w-full">
-                <div className="grid lg:grid-cols-[1fr_1fr] gap-16 items-center">
+            <div className="container mx-auto px-4 md:px-6 relative z-10 w-full">
+                <div className="grid grid-cols-1 lg:grid-cols-[1fr_1fr] gap-8 md:gap-12 lg:gap-16 items-center">
 
                     {/* Left: Phone Mockup */}
                     <motion.div
@@ -20,9 +20,9 @@ export function StudentFeatureSection() {
                         transition={{ duration: 0.6 }}
                         className="flex justify-center"
                     >
-                        <div className="relative w-[320px] h-[650px] bg-zinc-900 border-[14px] border-zinc-800 rounded-[50px] shadow-2xl overflow-hidden flex flex-col">
+                        <div className="relative w-[280px] sm:w-[320px] h-[570px] sm:h-[650px] bg-zinc-900 border-[12px] sm:border-[14px] border-zinc-800 rounded-[44px] sm:rounded-[50px] shadow-2xl overflow-hidden flex flex-col mx-auto">
                             {/* Phone Notch */}
-                            <div className="absolute top-0 left-1/2 -translate-x-1/2 w-32 h-7 bg-zinc-800 rounded-b-2xl z-20" />
+                            <div className="absolute top-0 left-1/2 -translate-x-1/2 w-28 sm:w-32 h-6 sm:h-7 bg-zinc-800 rounded-b-2xl z-20" />
 
                             {/* Phone UI Header */}
                             <div className="bg-emerald-600 h-24 p-6 pt-10 flex justify-between items-start text-white relative z-10 rounded-[38px]">
@@ -97,16 +97,16 @@ export function StudentFeatureSection() {
 
 
                     {/* Right: Narrative */}
-                    <div className="text-left">
-                        <span className="text-emerald-700 font-bold tracking-widest uppercase text-sm mb-4 block">Student Experience</span>
-                        <h2 className="text-4xl md:text-5xl font-bold text-zinc-900 mb-6 leading-tight">
+                    <div className="text-left mt-8 lg:mt-0">
+                        <span className="text-emerald-700 font-bold tracking-widest uppercase text-xs md:text-sm mb-3 md:mb-4 block">Student Experience</span>
+                        <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-zinc-900 mb-4 md:mb-6 leading-tight">
                             The First Line of Defense: <br /><span className="text-emerald-600">24/7 & Always Accessible</span>
                         </h2>
-                        <p className="text-lg text-zinc-600 mb-8 leading-relaxed">
+                        <p className="text-base md:text-lg text-zinc-600 mb-6 md:mb-8 leading-relaxed">
                             We bridge the gap between hesitation and help. A clinically-grounded AI companion that students actually trust enough to open up to.
                         </p>
 
-                        <div className="grid gap-8">
+                        <div className="grid gap-6 md:gap-8">
                             {[
                                 { title: "Frictionless Access", desc: "Zero wait times. Immediate 24/7 triage that captures distress in real-time.", icon: <User className="w-6 h-6 text-emerald-600" /> },
                                 { title: "Complete Anonymity", desc: "A judgment-free zone. Total anonymity empowers students to report issues early.", icon: <ShieldCheck className="w-6 h-6 text-emerald-600" /> },

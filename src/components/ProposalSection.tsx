@@ -16,10 +16,10 @@ export function ProposalSection() {
                     transition={{ duration: 0.6 }}
                     className="mb-16"
                 >
-                    <h2 className="text-4xl md:text-5xl font-bold text-zinc-900 mb-6 tracking-tight">
+                    <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-zinc-900 mb-4 md:mb-6 tracking-tight">
                         Build a <span className="text-emerald-600">Thriving Campus.</span>
                     </h2>
-                    <p className="text-xl text-zinc-600 max-w-5xl mx-auto leading-relaxed">
+                    <p className="text-lg md:text-xl text-zinc-600 max-w-5xl mx-auto leading-relaxed">
                         Join the cohort of forward-thinking universities adopting the standard for student success.
                     </p>
                 </motion.div>
@@ -27,7 +27,7 @@ export function ProposalSection() {
                 <div className="max-w-4xl mx-auto bg-zinc-50 border border-zinc-200 rounded-[3rem] p-10 md:p-16 relative overflow-hidden shadow-2xl">
                     <div className="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-emerald-400 to-blue-500" />
 
-                    <div className="grid md:grid-cols-3 gap-8 mb-12 relative z-10">
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 mb-10 md:mb-12 relative z-10">
                         {/* Connecting Line - positioned to be behind the numbers */}
                         <div className="hidden md:block absolute top-[2.5rem] left-0 w-full h-[2px] bg-zinc-100 -z-10" />
 
@@ -37,16 +37,16 @@ export function ProposalSection() {
                             { step: "03", title: "Campus Rollout", desc: "Full integration across all departments." }
                         ].map((item, i) => (
                             <div key={i} className="text-left relative">
-                                <span className="bg-zinc-50 pr-4 text-6xl font-bold text-zinc-200 mb-4 font-mono inline-block">
+                                <span className="bg-zinc-50 pr-3 md:pr-4 text-5xl md:text-6xl font-bold text-zinc-200 mb-3 md:mb-4 font-mono inline-block">
                                     {item.step}
                                 </span>
-                                <h3 className="text-xl font-bold text-zinc-900 mb-2">{item.title}</h3>
+                                <h3 className="text-lg md:text-xl font-bold text-zinc-900 mb-2">{item.title}</h3>
                                 <p className="text-zinc-500 text-sm leading-relaxed">{item.desc}</p>
                             </div>
                         ))}
                     </div>
 
-                    <div className="flex flex-col md:flex-row items-center justify-center gap-6">
+                    <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-6">
                         <a
                             href="https://calendar.app.google/FiJSiC4TykCSvUQy9"
                             target="_blank"

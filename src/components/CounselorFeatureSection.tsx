@@ -5,19 +5,19 @@ import { Activity, Brain, FileText, Search, AlertTriangle, ArrowRight } from 'lu
 
 export function CounselorFeatureSection() {
     return (
-        <section className="h-screen bg-white text-zinc-900 relative overflow-hidden flex items-center">
+        <section className="h-screen bg-white text-zinc-900 relative overflow-hidden flex items-center px-4 md:px-0">
             <div className="absolute top-0 left-0 w-[600px] h-[600px] bg-blue-50 rounded-full blur-[100px] pointer-events-none" />
 
-            <div className="container mx-auto px-6 relative z-10 w-full">
-                <div className="grid lg:grid-cols-[1fr_1.5fr] gap-8 items-center">
+            <div className="container mx-auto px-4 md:px-6 relative z-10 w-full">
+                <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.5fr] gap-6 md:gap-8 items-center">
 
                     {/* Left: Narrative */}
                     <div className="order-2 lg:order-1">
-                        <span className="text-emerald-600 font-bold tracking-widest uppercase text-sm mb-2 block">Staff Empowerment</span>
-                        <h2 className="text-3xl md:text-5xl font-bold text-zinc-900 mb-4 leading-tight">
+                        <span className="text-emerald-600 font-bold tracking-widest uppercase text-xs md:text-sm mb-2 block">Staff Empowerment</span>
+                        <h2 className="text-2xl sm:text-3xl md:text-5xl font-bold text-zinc-900 mb-3 md:mb-4 leading-tight">
                             <span className="text-emerald-600">A Thinking Partner</span> <br />for Counsellors.
                         </h2>
-                        <p className="text-base text-zinc-600 mb-6 leading-relaxed">
+                        <p className="text-sm md:text-base text-zinc-600 mb-4 md:mb-6 leading-relaxed">
                             Counselors are overwhelmed. Give them an AI "Second Brain" that handles the grunt work - enabling them to support 3x more students without burnout.
                         </p>
 

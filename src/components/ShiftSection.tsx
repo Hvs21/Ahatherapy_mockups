@@ -44,8 +44,8 @@ export function ShiftSection() {
     ];
 
     return (
-        <section className="py-20 bg-white text-zinc-900 relative overflow-hidden flex items-center min-h-screen">
-            <div className="container mx-auto px-6 relative z-10 w-full max-w-6xl">
+        <section className="py-16 md:py-20 bg-white text-zinc-900 relative overflow-hidden flex items-center min-h-screen px-4 md:px-0">
+            <div className="container mx-auto px-4 md:px-6 relative z-10 w-full max-w-6xl">
 
                 {/* Header */}
                 <motion.div
@@ -55,10 +55,10 @@ export function ShiftSection() {
                     transition={{ duration: 0.7 }}
                     className="text-center mb-14"
                 >
-                    <h2 className="text-4xl md:text-5xl font-bold text-zinc-900 mb-4 leading-tight tracking-tight">
+                    <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-zinc-900 mb-3 md:mb-4 leading-tight tracking-tight">
                         What is actually bothering <span className="text-emerald-600">our students?</span>
                     </h2>
-                    <p className="text-lg text-zinc-500 max-w-xl mx-auto">
+                    <p className="text-base md:text-lg text-zinc-500 max-w-xl mx-auto">
                         After talking to <b className="text-zinc-700">1000+ students</b> across <b className="text-zinc-700">70 colleges</b>
                     </p>
                 </motion.div>

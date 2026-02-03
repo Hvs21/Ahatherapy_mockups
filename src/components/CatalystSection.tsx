@@ -5,9 +5,9 @@ import { Sparkles, Smartphone, Eye, BarChart3, FileText, HeartHandshake, Users }
 
 export function CatalystSection() {
     return (
-        <section className="pt-8 pb-16 bg-white text-slate-900 relative overflow-hidden flex items-center min-h-screen">
+        <section className="pt-8 pb-16 md:pb-20 bg-white text-slate-900 relative overflow-hidden flex items-center min-h-screen px-4 md:px-0">
 
-            <div className="container mx-auto px-6 relative z-10 w-full max-w-5xl">
+            <div className="container mx-auto px-4 md:px-6 relative z-10 w-full max-w-5xl">
 
                 {/* Header */}
                 <motion.div
@@ -17,10 +17,10 @@ export function CatalystSection() {
                     transition={{ duration: 0.6 }}
                     className="text-center mb-12"
                 >
-                    <h2 className="text-4xl md:text-5xl font-bold text-slate-800 mb-3 leading-tight tracking-tight">
+                    <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-slate-800 mb-2 md:mb-3 leading-tight tracking-tight">
                         The AhaTherapy <span className="text-emerald-600">Ecosystem</span>
                     </h2>
-                    <p className="text-lg text-slate-500 max-w-2xl mx-auto">
+                    <p className="text-base md:text-lg text-slate-500 max-w-2xl mx-auto">
                         Connecting students, counselors, leadership, and parents — in one platform.
                     </p>
                 </motion.div>

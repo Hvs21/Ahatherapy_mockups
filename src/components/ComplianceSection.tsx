@@ -5,13 +5,13 @@ import { Shield, Lock, FileCheck, Server } from 'lucide-react';
 
 export function ComplianceSection() {
     return (
-        <section className="h-screen bg-white text-zinc-900 relative overflow-hidden flex items-center">
+        <section className="h-screen bg-white text-zinc-900 relative overflow-hidden flex items-center px-4 md:px-0">
             {/* Background Gradients */}
             <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-emerald-50/50 rounded-full blur-[100px] pointer-events-none" />
             <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-blue-50/50 rounded-full blur-[100px] pointer-events-none" />
 
-            <div className="container mx-auto px-6 relative z-10 w-full">
-                <div className="grid lg:grid-cols-[0.8fr_1.2fr] gap-16 items-center">
+            <div className="container mx-auto px-4 md:px-6 relative z-10 w-full">
+                <div className="grid grid-cols-1 lg:grid-cols-[0.8fr_1.2fr] gap-8 md:gap-12 lg:gap-16 items-center">
 
                     {/* LEFT: Header */}
                     <div>
@@ -21,11 +21,11 @@ export function ComplianceSection() {
                             viewport={{ once: true }}
                             transition={{ duration: 0.6 }}
                         >
-                            <h2 className="text-4xl md:text-5xl font-bold text-zinc-900 mb-6 leading-tight drop-shadow-sm">
+                            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-zinc-900 mb-4 md:mb-6 leading-tight drop-shadow-sm">
                                 The Gold Standard <br />
                                 <span className="text-emerald-600">for Campus Care.</span>
                             </h2>
-                            <p className="text-lg text-zinc-600 max-w-sm leading-relaxed">
+                            <p className="text-base md:text-lg text-zinc-600 max-w-sm leading-relaxed">
                                 Beyond compliance. Future-proof infrastructure solving the structural challenges of campus care.
                             </p>
                         </motion.div>
